@@ -15,7 +15,7 @@ const highlights = [
   { icon: SiJavascript, name: "JavaScript", scope: "実務", color: "#b58b00" },
   { icon: SiTypescript, name: "TypeScript", scope: "個人開発", color: "#3178c6" },
   { icon: SiPhp, name: "PHP", scope: "実務", color: "#777bb4" },
-  { icon: SiLaravel, name: "Laravel", scope: "既存処理の調査・軽微な改修", color: "#f42b20" },
+  { icon: SiLaravel, name: "Laravel Blade", scope: "既存テンプレートの改修", color: "#f42b20" },
   { icon: FaAws, name: "AWS", scope: "定期処理のECS対応", color: "#d97706" },
   { icon: SiDocker, name: "Docker", scope: "実務", color: "#2496ed" },
   { icon: SiGit, name: "Git", scope: "実務", color: "#f05032" },

@@ -28,7 +28,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       { name: "PHP", note: "既存Webの改修、API連携、管理画面とDBの連携、PHP 8.3対応" },
       { name: "WordPress", note: "テーマ・既存機能の改修" },
-      { name: "Laravel", note: "既存処理の調査と軽微な改修（Blade）" },
+      { name: "Laravel Blade", note: "既存テンプレートの改修" },
       { name: "MySQL / SQL", note: "テーブル設計、SQL作成、既存データの取得（Aurora）" },
       { name: "REST API / JSON", note: "API仕様の確認、取得、加工、画面表示" },
       { name: "PHPUnit", note: "テストの追加・実行" },
@@ -49,9 +49,10 @@ export const skillGroups: SkillGroup[] = [
     label: "個人開発",
     description: "実務経験と誤認されないよう分けて記載",
     items: [
-      { name: "TypeScript", note: "個人開発のWebサービスとこのポートフォリオで使用" },
-      { name: "Next.js", note: "個人開発のWebサービスとこのポートフォリオで使用" },
-      { name: "Cloudflare", note: "個人開発のWebサービスの公開環境などで使用" },
+      { name: "TypeScript", note: "個人開発のWebサービス（ポケドク・UmaBuild）とこのポートフォリオで使用" },
+      { name: "Next.js", note: "個人開発のWebサービス（ポケドク・UmaBuild）とこのポートフォリオで使用" },
+      { name: "Cloudflare", note: "個人開発のWebサービスの公開環境（Workers・D1・R2）で使用" },
+      { name: "Python / FastAPI", note: "UmaBuildの機械学習API（LightGBM）で使用" },
       { name: "AIツールを活用した開発", note: "個人開発ではAIコーディングツールを使って実装・レビューを進めています" },
     ],
   },

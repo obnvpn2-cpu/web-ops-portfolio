@@ -21,8 +21,8 @@ export const currentWork = [
   {
     title: "サーバー・DB",
     description:
-      "PHPによる外部APIのデータ取得とJSON生成、管理画面からDBを更新する機能のテーブル設計・SQL作成・実装を担当しました。Laravelは既存処理の調査と軽微な改修が中心です。",
-    technologies: "PHP / Laravel（Blade） / MySQL（Aurora） / SQL / REST API / JSON",
+      "PHPによる外部APIのデータ取得とJSON生成、管理画面からDBを更新する機能のテーブル設計・SQL作成・実装を担当しました。Laravelは、Bladeによる既存テンプレートの改修の範囲で扱っています。",
+    technologies: "PHP / Laravel Blade / MySQL（Aurora） / SQL / REST API / JSON",
   },
   {
     title: "定期処理・インフラ",

@@ -1,6 +1,6 @@
 const steps = [
   { tech: "Chartbeat API", detail: "記事ランキングのデータ取得元" },
-  { tech: "PHP + cron", detail: "10分ごとにAPIからデータを取得し、表示用のJSONを生成" },
+  { tech: "PHP + cron", detail: "定期的にAPIからデータを取得し、表示用のJSONを生成" },
   { tech: "JSON", detail: "取得に失敗したときは、前回生成したデータをそのまま使う" },
   { tech: "JavaScript", detail: "JSONを読み込み、記事ランキングを表示" },
 ];

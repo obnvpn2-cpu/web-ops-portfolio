@@ -3,6 +3,7 @@ import { CareerDirection } from "@/components/CareerDirection";
 import { CaseStudyList } from "@/components/CaseStudyList";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
+import { PersonalServices } from "@/components/PersonalServices";
 import { SiteHeader } from "@/components/SiteHeader";
 import { TechExperience } from "@/components/TechExperience";
 
@@ -20,6 +21,7 @@ export default function Home() {
       <main id="main-content" tabIndex={-1}>
         <Hero />
         <CaseStudyList />
+        <PersonalServices />
 
         <section id="capabilities" className="scroll-mt-20 border-y border-slate-200 bg-slate-50 py-7 sm:py-9">
           <div className="mx-auto grid max-w-7xl gap-7 px-5 sm:px-8 lg:grid-cols-[0.78fr_repeat(4,1fr)] lg:items-center lg:gap-0">

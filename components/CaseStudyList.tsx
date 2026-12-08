@@ -38,9 +38,9 @@ export function CaseStudyList() {
             <ChartbeatFlow className="rounded-sm border border-white/15 bg-[#041f30]" />
 
             <dl className="grid gap-6 border-t border-white/20 pt-7 sm:grid-cols-3 lg:col-span-2">
-              <CaseFact term="課題" detail="記事ランキングの表示を外部サービスに依存しており、その動作が不安定になっていました。" />
+              <CaseFact term="課題" detail="記事ランキングの表示に使っていた外部のランキングサービスの動作が不安定になっていました。" />
               <CaseFact term="対応" detail="API利用制限の調査、PHPでの取得・JSON生成、JavaScriptでの表示、定期更新とログ処理、CORSの原因特定まで担当しました。" />
-              <CaseFact term="結果" detail="取得に失敗しても前回データで表示を続けられる形で内製化し、本番公開しました。" />
+              <CaseFact term="結果" detail="従来の外部ランキングサービスを自社実装に置き換えて本番公開し、表示速度について社内担当者から好評を得ました。" />
             </dl>
 
             <Link

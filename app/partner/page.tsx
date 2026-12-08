@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { CaseStudyGroups } from "@/components/CaseStudyList";
 import { Footer } from "@/components/Footer";
+import { PersonalServices } from "@/components/PersonalServices";
 import { SiteHeader } from "@/components/SiteHeader";
 import { TechExperience } from "@/components/TechExperience";
 import { caseStudies } from "@/data/caseStudies";
@@ -65,6 +66,8 @@ export default function PartnerPage() {
             <CaseStudyGroups studies={caseStudies} from="partner" />
           </div>
         </section>
+
+        <PersonalServices />
 
         <TechExperience />
       </main>
