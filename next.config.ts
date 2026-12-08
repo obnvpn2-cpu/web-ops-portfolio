@@ -5,6 +5,8 @@ const basePath = isGitHubPages ? "/web-ops-portfolio" : "";
 
 const nextConfig: NextConfig = {
   output: "export",
+  // /partner/ などを partner/index.html として出力し、GitHub Pages で末尾スラッシュ付きURLを解決する
+  trailingSlash: true,
   basePath,
   assetPrefix: basePath,
 };
