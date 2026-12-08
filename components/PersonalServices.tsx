@@ -1,10 +1,11 @@
 import { ArrowUpRight } from "lucide-react";
 import { personalServices, personalServicesNote } from "@/data/personalServices";
 
-/** 個人開発のWebサービス。実務の実績と混同しないよう別セクションにする。トップと /partner/ で共用。 */
-export function PersonalServices() {
+/** 個人開発のWebサービス。実務の実績と混同しないよう別セクションにする。トップと /partner/ で共用。
+ *  前後のセクションの罫線と重ならないよう、区切り線は呼び出し側で指定する。 */
+export function PersonalServices({ className = "" }: { className?: string }) {
   return (
-    <section id="personal-projects" className="scroll-mt-20 border-b border-slate-200 bg-white py-12 sm:py-16">
+    <section id="personal-projects" className={`scroll-mt-20 border-slate-200 bg-white py-12 sm:py-16 ${className}`}>
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <h2 className="text-2xl font-black text-[#082f49]">個人開発のWebサービス</h2>
         <p className="mt-2 max-w-3xl text-xs leading-6 text-slate-600">{personalServicesNote}</p>

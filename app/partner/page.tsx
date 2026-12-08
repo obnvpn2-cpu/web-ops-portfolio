@@ -67,7 +67,7 @@ export default function PartnerPage() {
           </div>
         </section>
 
-        <PersonalServices />
+        <PersonalServices className="border-b" />
 
         <TechExperience />
       </main>

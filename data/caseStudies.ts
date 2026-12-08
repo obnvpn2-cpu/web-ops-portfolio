@@ -104,7 +104,7 @@ export const caseStudies: CaseStudy[] = [
       "社内システムのため、DB構造や設定値は掲載していません。機能ごとの担当範囲と公開状況のみ記載しています。",
     problem:
       "一部の項目は、内容を変えるたびに開発者がファイルを更新する必要がありました。",
-    responsibilities: ["管理画面の実装", "テーブル設計", "SQL作成", "PHPUnitでのテスト", "CloudWatchでの監視追加"],
+    responsibilities: ["管理画面の実装", "テーブル設計", "SQL作成", "PHP実装", "PHPUnitでのテスト", "CloudWatchでの監視追加"],
     role: "管理画面の実装、DB連携機能のテーブル設計・SQL作成、会員向けデータ公開機能の改修・テスト・監視追加などを担当しました。",
     processTitle: "機能ごとの担当",
     process: [

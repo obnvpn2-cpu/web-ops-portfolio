@@ -21,7 +21,7 @@ export default function Home() {
       <main id="main-content" tabIndex={-1}>
         <Hero />
         <CaseStudyList />
-        <PersonalServices />
+        <PersonalServices className="border-t" />
 
         <section id="capabilities" className="scroll-mt-20 border-y border-slate-200 bg-slate-50 py-7 sm:py-9">
           <div className="mx-auto grid max-w-7xl gap-7 px-5 sm:px-8 lg:grid-cols-[0.78fr_repeat(4,1fr)] lg:items-center lg:gap-0">

@@ -24,7 +24,7 @@ export function SiteHeader({ base = "/", navigation = homeNavigation }: { base?:
             <span className="text-sm font-black tracking-[0.08em] sm:text-base">{profile.role}</span>
           </a>
 
-          <nav aria-label="サイトナビゲーション" className="hidden items-center gap-7 md:flex">
+          <nav aria-label="サイトナビゲーション" className="hidden items-center gap-7 lg:flex">
             <ul className="flex items-center gap-7 text-xs font-bold text-slate-700">
               {navigation.map((item) => (
                 <li key={item.hash}>
@@ -43,7 +43,7 @@ export function SiteHeader({ base = "/", navigation = homeNavigation }: { base?:
             </a>
           </nav>
 
-          <details className="group relative md:hidden">
+          <details className="group relative lg:hidden">
             <summary className="grid size-11 cursor-pointer list-none place-items-center text-[#082f49] focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-cyan-700 [&::-webkit-details-marker]:hidden">
               <Menu aria-hidden="true" size={29} strokeWidth={1.8} />
               <span className="sr-only">メニューを開く</span>
