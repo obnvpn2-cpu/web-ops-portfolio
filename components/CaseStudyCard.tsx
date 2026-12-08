@@ -4,7 +4,9 @@ import { ArrowRight } from "lucide-react";
 import type { CaseStudy } from "@/data/caseStudies";
 import { assetPath } from "@/lib/assetPath";
 
-export function CaseStudyCard({ study, compact = false }: { study: CaseStudy; compact?: boolean }) {
+export function CaseStudyCard({ study, compact = false, from }: { study: CaseStudy; compact?: boolean; from?: "partner" }) {
+  const href = `/case-studies/${study.slug}/${from ? `?from=${from}` : ""}`;
+
   if (compact) {
     return (
       <article className="grid gap-4 border-b border-slate-200 py-5 sm:grid-cols-[0.55fr_1fr_auto] sm:items-center sm:gap-7">
@@ -14,7 +16,7 @@ export function CaseStudyCard({ study, compact = false }: { study: CaseStudy; co
         </div>
         <p className="text-sm leading-7 text-slate-600">{study.summary}</p>
         <Link
-          href={`/case-studies/${study.slug}`}
+          href={href}
           className="inline-flex min-h-10 w-fit items-center gap-2 text-sm font-bold text-cyan-800 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cyan-700"
         >
           詳しく見る
@@ -29,8 +31,8 @@ export function CaseStudyCard({ study, compact = false }: { study: CaseStudy; co
       {study.thumbnail ? (
         <div className="aspect-[8/5] overflow-hidden rounded-sm bg-slate-100">
           <Image
-            src={assetPath(study.thumbnail)}
-            alt={study.thumbnailAlt ?? ""}
+            src={assetPath(study.thumbnail.src)}
+            alt={study.thumbnail.alt}
             width={640}
             height={400}
             loading="lazy"
@@ -45,7 +47,7 @@ export function CaseStudyCard({ study, compact = false }: { study: CaseStudy; co
         <h4 className="mt-2 text-balance text-lg font-black leading-7 text-[#082f49]">{study.title}</h4>
         <p className="mt-2 line-clamp-3 text-xs leading-6 text-slate-600">{study.summary}</p>
         <Link
-          href={`/case-studies/${study.slug}`}
+          href={href}
           className="mt-3 inline-flex min-h-10 items-center gap-2 text-xs font-bold text-cyan-800 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cyan-700"
         >
           詳しく見る

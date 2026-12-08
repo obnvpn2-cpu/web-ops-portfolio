@@ -1,4 +1,5 @@
 ﻿export const categories = ["Web開発", "Web制作", "業務自動化"] as const;
+export const featuredSlug = "chartbeat-ranking";
 
 export type CaseStudy = {
   slug: string;
@@ -9,8 +10,7 @@ export type CaseStudy = {
   type: string;
   summary: string;
   sourceUrl?: string;
-  thumbnail?: string;
-  thumbnailAlt?: string;
+  thumbnail?: { src: string; alt: string };
   confidentiality: string;
   problem: string;
   responsibilities: string[];
@@ -104,8 +104,8 @@ export const caseStudies: CaseStudy[] = [
     problem:
       "一部の項目は、内容を変えるたびに開発者がファイルを更新する必要がありました。",
     responsibilities: ["テーブル設計", "SQL作成", "PHP実装", "PHPUnitでのテスト", "CloudWatchでの監視追加"],
-    role: "下記の3つの機能で、設計・実装・テストを担当しました。機能ごとに公開状況が異なります。",
-    processTitle: "機能ごとの担当と状況",
+    role: "下記の3つの機能で、設計・実装・テストを担当しました。",
+    processTitle: "機能ごとの担当",
     process: [
       {
         title: "記事並び替え用の管理画面（公開済み）",
@@ -169,8 +169,7 @@ export const caseStudies: CaseStudy[] = [
     period: "2026",
     type: "会員向けイベントLP / 特設ページ",
     sourceUrl: "https://kahoku.news/members/rakuyuru2026/",
-    thumbnail: "/images/rakuyuru-2026.png",
-    thumbnailAlt: "鉄平の「楽ゆる」トークイベントLPの画面",
+    thumbnail: { src: "/images/rakuyuru-2026.png", alt: "鉄平の「楽ゆる」トークイベントLPの画面" },
     summary: "担当者へのヒアリングから、ページ構成、デザインの方向性の整理、技術選定、実装、本番公開まで主担当として対応したイベントLPです。",
     confidentiality: "公開ページで確認できる情報と担当範囲のみ掲載。社内の制作フロー、数値、未公開情報は掲載していません。",
     problem: "会員向けトークイベントの内容、応募方法、有料プランとの関係を、短期間で分かりやすく伝える必要がありました。",
@@ -197,8 +196,7 @@ export const caseStudies: CaseStudy[] = [
     period: "2026",
     type: "受験情報ページ / ニュース連携",
     sourceUrl: "https://kahoku.news/exam/miyagi-hs/",
-    thumbnail: "/images/miyagi-high-school-exam.png",
-    thumbnailAlt: "宮城の高校入試 特設ページの画面",
+    thumbnail: { src: "/images/miyagi-high-school-exam.png", alt: "宮城の高校入試 特設ページの画面" },
     summary: "ページ要望をもとにデザインし、最新ニュースをMySQLデータベースと連携して表示する受験情報ページです。",
     confidentiality: "公開ページで確認できる情報と担当範囲のみ掲載。DB構造の詳細、管理画面、社内運用情報は掲載していません。",
     problem: "高校入試に関するニュース、倍率、問題と解説、関連リンクを、受験生や保護者が探しやすい形でまとめる必要がありました。",

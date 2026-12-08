@@ -9,9 +9,13 @@ import { partner } from "@/data/profile";
 
 const base = "/partner/";
 
+const title = `${partner.title} | Web Engineer Portfolio`;
+
 export const metadata: Metadata = {
-  title: `${partner.title} | Web Engineer Portfolio`,
+  title,
   description: partner.intro,
+  openGraph: { title, description: partner.intro, url: base, type: "website", locale: "ja_JP" },
+  twitter: { card: "summary_large_image", title, description: partner.intro },
 };
 
 export default function PartnerPage() {
@@ -58,7 +62,7 @@ export default function PartnerPage() {
             <p className="mt-2 text-xs leading-6 text-slate-600">
               社内案件は、公開できる担当範囲と技術構成のみ掲載しています。各実績の詳細ページで、担当範囲と公開状況を確認できます。
             </p>
-            <CaseStudyGroups studies={caseStudies} />
+            <CaseStudyGroups studies={caseStudies} from="partner" />
           </div>
         </section>
 

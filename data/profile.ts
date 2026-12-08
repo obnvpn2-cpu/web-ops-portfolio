@@ -15,7 +15,7 @@ export const currentWork = [
   {
     title: "フロントエンド",
     description:
-      "PHP / HTMLベースの既存ページの改修と、ページの一部をReactコンポーネントへ切り出す部分的なReact化を担当しました。",
+      "PHP / HTMLベースの既存ページを改修し、ページの一部をReactコンポーネントへ切り出す部分的なReact化も行っています。",
     technologies: "HTML / CSS / Sass / JavaScript / jQuery / React / Tailwind CSS",
   },
   {

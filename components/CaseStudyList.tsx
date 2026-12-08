@@ -1,13 +1,12 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { caseStudies, categories, type CaseStudy } from "@/data/caseStudies";
+import { caseStudies, categories, featuredSlug, type CaseStudy } from "@/data/caseStudies";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
 import { ChartbeatFlow } from "@/components/ChartbeatFlow";
 
-const featuredSlug = "chartbeat-ranking";
-
 export function CaseStudyList() {
-  const chartbeat = caseStudies.find((study) => study.slug === featuredSlug)!;
+  const chartbeat = caseStudies.find((study) => study.slug === featuredSlug);
+  if (!chartbeat) throw new Error(`featuredSlug "${featuredSlug}" が data/caseStudies.ts にありません`);
 
   return (
     <>
@@ -66,7 +65,7 @@ export function CaseStudyList() {
 }
 
 /** 実績をカテゴリごとに折りたたみなしで並べる。トップと /partner/ で共用。 */
-export function CaseStudyGroups({ studies }: { studies: CaseStudy[] }) {
+export function CaseStudyGroups({ studies, from }: { studies: CaseStudy[]; from?: "partner" }) {
   return (
     <div className="mt-2">
       {categories.map((category) => {
@@ -81,14 +80,14 @@ export function CaseStudyGroups({ studies }: { studies: CaseStudy[] }) {
             {withImage.length > 0 ? (
               <div className="mt-4 grid gap-4 lg:grid-cols-2">
                 {withImage.map((study) => (
-                  <CaseStudyCard key={study.slug} study={study} />
+                  <CaseStudyCard key={study.slug} study={study} from={from} />
                 ))}
               </div>
             ) : null}
             {rows.length > 0 ? (
               <div className={withImage.length > 0 ? "mt-2" : ""}>
                 {rows.map((study) => (
-                  <CaseStudyCard key={study.slug} study={study} compact />
+                  <CaseStudyCard key={study.slug} study={study} from={from} compact />
                 ))}
               </div>
             ) : null}

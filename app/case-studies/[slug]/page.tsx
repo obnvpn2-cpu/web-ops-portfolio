@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { BackLink } from "@/components/BackLink";
 import { ChartbeatFlow } from "@/components/ChartbeatFlow";
 import { Footer } from "@/components/Footer";
 import { SiteHeader } from "@/components/SiteHeader";
-import { caseStudies, getCaseStudy } from "@/data/caseStudies";
-import { assetPath } from "@/lib/assetPath";
+import { caseStudies, featuredSlug, getCaseStudy } from "@/data/caseStudies";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -49,13 +49,7 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
         <article>
           <header className="border-b border-slate-200 bg-slate-50">
             <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-16">
-              <a
-                href={assetPath("/#case-studies")}
-                className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-slate-700 underline decoration-slate-300 decoration-2 underline-offset-4 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-teal-700"
-              >
-                <ArrowLeft aria-hidden="true" size={16} />
-                実績一覧へ戻る
-              </a>
+              <BackLink />
               <div className="mt-10 max-w-4xl">
                 <p className="text-sm font-bold text-teal-800">{study.label} ・ {study.period}</p>
                 <h1 className="mt-4 text-balance text-3xl font-black [word-break:auto-phrase] leading-tight tracking-[-0.03em] text-slate-950 sm:text-6xl">
@@ -79,7 +73,7 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
           </header>
 
           <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-            {study.slug === "chartbeat-ranking" ? (
+            {study.slug === featuredSlug ? (
               <ChartbeatFlow className="mb-12 max-w-4xl rounded-sm bg-[#041f30]" />
             ) : null}
 
