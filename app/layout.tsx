@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "HTML / CSS / JavaScript / PHPによる既存Webの改修、API連携、管理画面とDBの連携、Web制作の実績をまとめたポートフォリオです。2019年から業務委託でWeb制作を始め、2021年以降は制作会社や新聞社でWeb制作・開発を担当しています。",
+    "HTML / CSS / JavaScript / PHPを中心とした約5年のWeb制作・開発経験と、Reactへの段階移行、API連携、運用改善の実績をまとめたポートフォリオです。",
   icons: {
     icon: [
       { url: new URL("icon.svg", siteUrl).toString(), type: "image/svg+xml" },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Web Engineer Portfolio | Web開発・フロントエンド",
     description:
-      "PHP・JavaScriptによる既存Webの改修、API連携、Web制作のケーススタディ。",
+      "約5年のWeb制作・開発経験と、React改修、API連携、本番運用のケーススタディ。",
     type: "website",
     locale: "ja_JP",
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Web Engineer Portfolio | Web開発・フロントエンド",
     description:
-      "PHP・JavaScriptによる既存Webの改修、API連携、Web制作のケーススタディ。",
+      "約5年のWeb制作・開発経験と、React改修、API連携、本番運用のケーススタディ。",
   },
 };
 

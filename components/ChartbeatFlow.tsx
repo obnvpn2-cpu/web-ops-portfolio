@@ -1,29 +1,65 @@
-const steps = [
-  { tech: "Chartbeat API", detail: "記事ランキングのデータ取得元" },
-  { tech: "PHP + cron", detail: "定期的にAPIからデータを取得し、表示用のJSONを生成" },
-  { tech: "JSON", detail: "取得に失敗したときは、前回生成したデータをそのまま使う" },
-  { tech: "JavaScript", detail: "JSONを読み込み、記事ランキングを表示" },
-];
+"use client";
+
+import Image from "next/image";
+import { useRef } from "react";
+import { assetPath } from "@/lib/assetPath";
 
 export function ChartbeatFlow({ className = "" }: { className?: string }) {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+
   return (
-    <figure className={`p-5 text-white sm:p-6 ${className}`}>
-      <figcaption className="text-xs font-black text-cyan-300">記事ランキング機能の処理の流れ</figcaption>
-      <ol className="mt-4">
-        {steps.map((step) => (
-          <li
-            key={step.tech}
-            className="relative grid gap-1 border-l border-cyan-400/40 pb-5 pl-5 last:border-transparent last:pb-0 sm:grid-cols-[8.5rem_1fr] sm:gap-4"
-          >
-            <span aria-hidden="true" className="absolute -left-[5px] top-1.5 size-[9px] bg-cyan-400" />
-            <span className="text-sm font-black">{step.tech}</span>
-            <span className="text-xs leading-6 text-slate-200">{step.detail}</span>
-          </li>
-        ))}
-      </ol>
-      <p className="mt-5 border-t border-white/15 pt-4 text-[11px] leading-5 text-slate-300">
-        定期実行のログを保存し、古いログは定期的に削除しています。
-      </p>
+    <figure className={className}>
+      <Image
+        src={assetPath("/images/chartbeat-ranking-flow.jpg")}
+        alt="Chartbeat APIを使った記事ランキング内製化の処理フロー"
+        width={1280}
+        height={720}
+        loading="lazy"
+        unoptimized
+        decoding="async"
+        className="h-auto w-full object-contain"
+      />
+      <button
+        ref={triggerRef}
+        type="button"
+        onClick={() => dialogRef.current?.showModal()}
+        className="mx-3 mb-3 mt-3 inline-flex min-h-11 items-center text-xs font-bold text-cyan-100 underline decoration-cyan-400 decoration-2 underline-offset-4 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-white md:hidden"
+      >
+        図を拡大して見る
+      </button>
+
+      <dialog
+        ref={dialogRef}
+        aria-label="Chartbeat APIを使った記事ランキング内製化の処理フロー"
+        onClose={() => triggerRef.current?.focus()}
+        className="m-0 h-[100dvh] max-h-none w-[100dvw] max-w-none overflow-hidden bg-[#041f30] p-0 text-white backdrop:bg-slate-950/80 md:hidden"
+      >
+        <div className="flex h-full flex-col">
+          <div className="flex min-h-12 items-center justify-between gap-4 border-b border-white/15 px-4 py-2">
+            <p className="text-xs font-bold">記事ランキング機能の処理フロー</p>
+            <form method="dialog">
+              <button
+                type="submit"
+                className="inline-flex min-h-11 items-center px-2 text-xs font-bold underline decoration-slate-400 underline-offset-4 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                閉じる
+              </button>
+            </form>
+          </div>
+          <div className="min-h-0 flex-1 p-2">
+            <Image
+              src={assetPath("/images/chartbeat-ranking-flow.jpg")}
+              alt="Chartbeat APIを使った記事ランキング内製化の処理フロー"
+              width={1280}
+              height={720}
+              unoptimized
+              decoding="async"
+              className="h-full w-full object-contain"
+            />
+          </div>
+        </div>
+      </dialog>
     </figure>
   );
 }

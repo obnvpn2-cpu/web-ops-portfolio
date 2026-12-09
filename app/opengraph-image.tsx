@@ -28,16 +28,16 @@ export default function Image() {
       >
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 28, fontWeight: 700 }}>
           <span>Web Engineer Portfolio</span>
-          <span style={{ color: "#0f766e" }}>Web制作・開発 2019年〜</span>
+          <span style={{ color: "#0f766e" }}>実務経験 約5年</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 84, fontWeight: 900, lineHeight: 1.15 }}>Web開発・フロントエンド</div>
           <div style={{ marginTop: 24, maxWidth: 820, fontSize: 34, lineHeight: 1.5 }}>
-            既存Webの改修、API連携、管理画面・DB連携、Web制作
+            既存Webの改修、Reactへの段階移行、API連携、公開後の運用
           </div>
         </div>
         <div style={{ display: "flex", gap: 16, fontSize: 24, fontWeight: 700 }}>
-          {["HTML / CSS / JavaScript", "PHP / MySQL", "REST API / cron"].map((item) => (
+          {["HTML / CSS / JavaScript", "PHP / React", "REST API / Cron"].map((item) => (
             <span key={item} style={{ border: "3px solid #0f172a", padding: "12px 18px", background: "#ffffff" }}>
               {item}
             </span>
