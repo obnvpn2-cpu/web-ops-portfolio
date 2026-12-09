@@ -1,7 +1,8 @@
+import { homeNavigation, type NavItem } from "@/data/navigation";
 import { profile } from "@/data/profile";
 import { assetPath } from "@/lib/assetPath";
 
-export function Footer() {
+export function Footer({ base = "/", navigation = homeNavigation }: { base?: string; navigation?: NavItem[] }) {
   return (
     <footer className="bg-[#041f30] px-5 py-6 text-white sm:px-8">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 text-[11px] sm:flex-row sm:items-center sm:justify-between">
@@ -10,10 +11,13 @@ export function Footer() {
         </p>
         <nav aria-label="フッターナビゲーション">
           <ul className="flex flex-wrap gap-x-5 gap-y-2 font-bold text-slate-300">
-            <li><a className="inline-flex min-h-11 items-center hover:text-white" href={assetPath("/#case-studies")}>実績</a></li>
-            <li><a className="inline-flex min-h-11 items-center hover:text-white" href={assetPath("/#capabilities")}>できること</a></li>
-            <li><a className="inline-flex min-h-11 items-center hover:text-white" href={assetPath("/#tech-stack")}>技術経験</a></li>
-            <li><a className="inline-flex min-h-11 items-center hover:text-white" href={assetPath("/#desired-work")}>希望する業務</a></li>
+            {navigation.map((item) => (
+              <li key={item.hash}>
+                <a className="inline-flex min-h-11 items-center hover:text-white" href={assetPath(base + item.hash)}>
+                  {item.label}
+                </a>
+              </li>
+            ))}
           </ul>
         </nav>
       </div>

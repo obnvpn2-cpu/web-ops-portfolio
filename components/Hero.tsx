@@ -22,7 +22,7 @@ export function Hero() {
               href={assetPath("/#case-studies")}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm bg-[#082f49] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-cyan-800 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-cyan-700"
             >
-              制作事例を見る
+              実績を見る
               <ArrowDown aria-hidden="true" className="motion-arrow-down" size={16} />
             </a>
             <a
