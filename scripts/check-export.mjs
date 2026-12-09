@@ -1,5 +1,6 @@
 // Checks the GitHub Pages static export in ./out: expected pages exist and
 // every root-relative URL in the HTML carries the basePath exactly once.
+// Run after a build with GITHUB_ACTIONS=true (as in CI), which enables the basePath.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -12,6 +13,7 @@ for (const f of ["next.config.js", "next.config.mjs", "next.config.cjs"]) {
 }
 
 const slugs = [...readFileSync("data/caseStudies.ts", "utf8").matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]);
+if (!slugs.length) errors.push("no case study slugs found in data/caseStudies.ts");
 const pages = ["index.html", "partner/index.html", ...slugs.map((s) => `case-studies/${s}/index.html`)];
 for (const p of pages) if (!existsSync(join(OUT, p))) errors.push(`missing page: ${p}`);
 
