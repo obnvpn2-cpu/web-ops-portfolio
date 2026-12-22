@@ -21,13 +21,13 @@ export const currentWork = [
   {
     title: "サーバー・DB",
     description:
-      "PHPによる外部APIのデータ取得とJSON生成、管理画面からDBを更新する機能のテーブル設計・SQL作成・実装を担当しました。Laravelは、Bladeによる既存テンプレートの改修の範囲で扱っています。",
+      "PHPによる外部APIのデータ取得とJSON生成、管理画面とDBを連携する機能の改修、SQL作成を担当しました。DB設計・設定の権限が必要な作業は社員と連携しています。Laravelは、Bladeによる既存テンプレートの改修の範囲で扱っています。",
     technologies: "PHP / Laravel Blade / MySQL（Aurora） / SQL / REST API / JSON",
   },
   {
     title: "定期処理・インフラ",
     description:
-      "定期更新処理のPHP 8.3・ECS対応として、既存コードのGit管理への取り込み、CLI用の改修、Terraformでの定期実行設定の変更を担当し、ステージングで動作を確認しました。本番切替は別の担当者が実施しています。",
+      "定期更新処理のPHP 8.3・ECS対応として、既存コードのGit管理への取り込み、CLI用の改修、定期実行設定の移行対応に携わり、ステージングで動作を確認しました。AWSの設定変更や本番切替など権限が必要な作業は社員が担当しています。",
     technologies: "Docker / ECS（Fargate） / EventBridge Scheduler / Terraform / cron",
   },
   {
@@ -35,6 +35,11 @@ export const currentWork = [
     description:
       "入力値検証、DB制約、脆弱性対応、CI設定などのコードレビューで不備を指摘し、不具合の再現・検証を行っています。PHPUnitでテストを追加・実行し、CloudWatchでの監視も追加しました。",
     technologies: "PHPUnit / CloudWatch / Git / GitHub / GitLab",
+  },
+  {
+    title: "AIを活用した開発・レビュー",
+    description: "Claude CodeとMCPでBacklog・GitHubの情報を参照し、Teams・Outlookの連絡や社内Wikiも確認して作業を整理します。複数の実装案から既存の設計方針に沿うものを選び、実装・差分確認・テストを実施。他の開発者のPRもレビューし、問題点を指摘しています。Hooksやレビュー実行ルールを個人設定し、セキュリティ関連の変更では専用レビューを実施。必要に応じてPlaywrightを使い、ステージングは自身でも目視確認します。コメント投稿・送信は自身で行います。",
+    technologies: "Claude Code / MCP / Backlog / GitHub / Microsoft 365 / Hooks / Playwright",
   },
 ];
 
