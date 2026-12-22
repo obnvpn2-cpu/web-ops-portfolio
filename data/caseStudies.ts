@@ -151,7 +151,7 @@ export const caseStudies: CaseStudy[] = [
         description: "コンテナからコマンドとして実行できるよう処理をCLI用に改修し、PHP 8.3で動くよう対応しました。",
       },
       {
-        title: "定期実行設定の変更",
+        title: "定期実行設定の移行対応",
         description: "Terraformによる定期実行設定（EventBridge Scheduler）の移行対応に携わりました。",
       },
       {
