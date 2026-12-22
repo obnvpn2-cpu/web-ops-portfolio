@@ -33,7 +33,7 @@ export const currentWork = [
   {
     title: "レビュー・テスト",
     description:
-      "入力値検証、DB制約、脆弱性対応、CI設定などのコードレビューで不備を指摘し、不具合の再現・検証を行っています。PHPUnitでテストを追加・実行し、CloudWatchでの監視も追加しました。",
+      "入力値検証、DB制約、脆弱性対応、CI設定などのコードレビューで不備を指摘し、不具合の再現・検証を行っています。PHPUnitでテストを追加・実行し、CloudWatchを用いた監視対応にも携わりました。",
     technologies: "PHPUnit / CloudWatch / Git / GitHub / GitLab",
   },
   {
